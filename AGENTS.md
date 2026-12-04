@@ -27,6 +27,6 @@ This is a standalone Rust library. Apply the parent Rust project instructions.
 - Resolve charts case-insensitively and share cached location fetches. Return owned or immutable cached metadata.
 - Preserve unknown catalog and recognition fields. Only classify music service URLs using parsed host boundaries; only actual ringtone actions may populate ringtone fields.
 - Verify transport through real local HTTP servers and decoding through real subprocesses. Keep live service verification separate from local results.
-- Use meaningful red/green tests, temporarily disable implementation to verify failure, restore it, and run all checks. Runtime code changes require test-file changes and at least 90% line coverage.
+- For executable behavior changes, add or update meaningful behavioral tests and apply the coverage scope and metrics in the `programming` skill. Use red/green tests, temporarily disable the implementation to verify failure, then restore it and rerun the relevant checks.
 - Keep temporary files and evidence in `.tmp/`. Keep standing policy here; keep progress and assignments elsewhere.
 - Preserve copyright and MIT notices. Never publish packages, releases, or tags without explicit authorization.
